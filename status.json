@@ -3,33 +3,29 @@
   "OpenAlex works": 62,
   "Crossref": 12,
   "sinta": {
-   "profile_fields": [],
-   "grants": 0,
-   "services": 0,
-   "iprs": 0,
-   "books": 0,
-   "scopus": 0,
-   "errors": [
-    "profil: HTTP Error 403: Forbidden",
-    "researches: HTTP Error 403: Forbidden",
-    "services: HTTP Error 403: Forbidden",
-    "iprs: HTTP Error 403: Forbidden",
-    "books: HTTP Error 403: Forbidden",
-    "scopus: HTTP Error 403: Forbidden"
-   ]
+   "profile_fields": [
+    "affil_score",
+    "score",
+    "score3",
+    "table"
+   ],
+   "grants": 10,
+   "services": 10,
+   "iprs": 10,
+   "books": 10,
+   "scopus": 8,
+   "errors": []
   }
  },
- "run": "2026-11-09T08:42+07:00",
+ "run": "2026-11-16T08:57+07:00",
  "changes": [
-  "Metrik: {'works': 62, 'citations': 73, 'h_index': 4, 'i10_index': 2, 'source': 'OpenAlex'} -> {'works': 62, 'citations': 115, 'h_index': 5, 'i10_index': 2, 'source': 'OpenAlex'}",
-  "+ [2026] REGULATORY ARCHITECTURE, INSTITUTIONAL GOVERNANCE AND TECHNOLOGICAL ADOPTION IN FINANCIAL FRAUD PREVENTION: A SYSTEMATIC LITERATURE REVIEW WITH IMPLICATIONS FOR EMERGING ECONOMICS (jurnal/ml)"
+  "SINTA score: 1.539 -> 1.511",
+  "SINTA affil_score: 1.539 -> 1.511",
+  "SINTA table: {'Scopus': {'articles': 7, 'citations': 33, 'cited': 5, 'h': 4, 'i10': 1, 'g': 6}, 'Google Scholar': {'articles': 116, 'citations': 358, 'cited': 50, 'h': 8, 'i10': 6, 'g': 1}, 'Web of Science': {'articles': 7, 'citations': 2, 'cited': 1, 'h': 1, 'i10': 0, 'g': 1}} -> {'Scopus': {'articles': 7, 'citations': 34, 'cited': 5, 'h': 4, 'i10': 1, 'g': 6}, 'Google Scholar': {'articles': 116, 'citations': 358, 'cited': 50, 'h': 8, 'i10': 6, 'g': 1}, 'Web of Science': {'articles': 7, 'citations': 2, 'cited': 1, 'h': 1, 'i10': 0, 'g': 1}}",
+  "+ SINTA grants [2022] ANALISIS FAKTOR PENGARUH LAMA STUDI PADA MAHASISWA TINGKAT AKHIR DENGAN METODE SIMPLE MULTI ATTRIBUTE RATING TECHNIQUE EXPLOITING RANK (SMARTER) UNTUK KELULUSAN TEPAT WAKTU",
+  "+ SINTA grants [2021] PREDIKSI PANDEMI COVID-19 KOTA SEMARANG MENGGUNAKAN ARIMA (AUTO REGRESIVE INTEGRATED MOVING AVERAGE)",
+  "+ SINTA services [2026] EVALUASI CLOSED-LOOP DETEKSI RAMBU LALU LINTAS BERBASIS DEEP LEARNING UNTUK NAVIGASI KENDARAAN OTONOM PROTOTIPE PADA PERANGKAT EMBEDDED",
+  "+ SINTA iprs [2025] Edukasi Halal Produk Bagi UMKM Kota Semarang"
  ],
- "warnings": [
-  "SINTA profil: HTTP Error 403: Forbidden",
-  "SINTA researches: HTTP Error 403: Forbidden",
-  "SINTA services: HTTP Error 403: Forbidden",
-  "SINTA iprs: HTTP Error 403: Forbidden",
-  "SINTA books: HTTP Error 403: Forbidden",
-  "SINTA scopus: HTTP Error 403: Forbidden"
- ]
+ "warnings": []
 }

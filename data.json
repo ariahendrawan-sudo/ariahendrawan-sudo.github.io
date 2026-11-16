@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-09",
+ "updated": "2026-11-16",
  "metrics": {
   "works": 62,
   "citations": 115,
@@ -754,7 +754,8 @@
    "en": 1,
    "src": "curated",
    "scopus": 1,
-   "sc": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85053543725"
+   "sc": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85053543725",
+   "q": "Q1"
   },
   {
    "y": 2018,
@@ -804,9 +805,9 @@
  "sinta": {
   "id": "5972607",
   "url": "https://sinta.kemdiktisaintek.go.id/authors/profile/5972607",
-  "score": "1.539",
+  "score": "1.511",
   "score3": "707",
-  "affil_score": "1.539",
+  "affil_score": "1.511",
   "prodi": "S1 Teknik Informatika",
   "subjects": [
    "Kecerdasan Buatan",
@@ -816,7 +817,7 @@
   "table": {
    "Scopus": {
     "articles": 7,
-    "citations": 33,
+    "citations": 34,
     "cited": 5,
     "h": 4,
     "i10": 1,
@@ -870,12 +871,32 @@
   },
   {
    "y": 2022,
+   "t": "ANALISIS FAKTOR PENGARUH LAMA STUDI PADA MAHASISWA TINGKAT AKHIR DENGAN METODE SIMPLE MULTI ATTRIBUTE RATING TECHNIQUE EXPLOITING RANK (SMARTER) UNTUK KELULUSAN TEPAT WAKTU",
+   "lead": "-",
+   "members": "",
+   "scheme": "Penelitian Dosen Pemula ( Pdp )",
+   "funder": "INTERNAL",
+   "role": "Anggota",
+   "src": "sinta"
+  },
+  {
+   "y": 2022,
    "t": "Analisis Faktor Pengaruh Lama Studi pada Mahasiswa Tingkat Akhir dengan Metode SMARTER untuk Kelulusan Tepat Waktu",
    "lead": "Lenny Margaretta Huizen",
    "members": "Aria Hendrawan, Agusta Praba Ristadi Pinem",
    "scheme": "Penelitian Dosen Pemula (PDP)",
    "funder": "Internal USM",
    "role": "Anggota"
+  },
+  {
+   "y": 2021,
+   "t": "PREDIKSI PANDEMI COVID-19 KOTA SEMARANG MENGGUNAKAN ARIMA (AUTO REGRESIVE INTEGRATED MOVING AVERAGE)",
+   "lead": "-",
+   "members": "",
+   "scheme": "Penelitian Dosen Pemula ( Pdp )",
+   "funder": "INTERNAL",
+   "role": "Anggota",
+   "src": "sinta"
   },
   {
    "y": 2021,
@@ -933,6 +954,16 @@
   }
  ],
  "services": [
+  {
+   "y": 2026,
+   "t": "EVALUASI CLOSED-LOOP DETEKSI RAMBU LALU LINTAS BERBASIS DEEP LEARNING UNTUK NAVIGASI KENDARAAN OTONOM PROTOTIPE PADA PERANGKAT EMBEDDED",
+   "lead": "-",
+   "members": "",
+   "scheme": "Penelitian Hibah Kompetisi Internal ( Phki )",
+   "funder": "INTERNAL",
+   "role": "Anggota",
+   "src": "sinta"
+  },
   {
    "y": 2026,
    "t": "Implementasi Website sebagai Media Promosi Digital dalam Mendukung Kemandirian BUMDes dan Penguatan Tata Kelola Desa Wisata Tegalwaton, Kabupaten Semarang",
@@ -1071,6 +1102,14 @@
    "cat": "Hak Cipta",
    "inventors": "Aria Hendrawan, Sri Budi Wahjuningsih, Mita Nurul Azkia, Vensy Vydia",
    "no": "EC002025161829"
+  },
+  {
+   "y": 2025,
+   "t": "Edukasi Halal Produk Bagi UMKM Kota Semarang",
+   "cat": "Hak Cipta",
+   "inventors": "-",
+   "no": "EC00202526654",
+   "src": "sinta"
   },
   {
    "y": 2025,
