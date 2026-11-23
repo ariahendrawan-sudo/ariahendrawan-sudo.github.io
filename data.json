@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "metrics": {
-  "works": 62,
-  "citations": 115,
-  "h_index": 5,
-  "i10_index": 2,
+  "works": 64,
+  "citations": 178,
+  "h_index": 6,
+  "i10_index": 4,
   "source": "OpenAlex"
  },
  "counts_by_year": [
@@ -26,12 +26,12 @@
   [
    2018,
    2,
-   0
+   1
   ],
   [
    2019,
    5,
-   1
+   2
   ],
   [
    2020,
@@ -41,32 +41,32 @@
   [
    2021,
    7,
-   9
+   11
   ],
   [
    2022,
    7,
-   11
+   18
   ],
   [
    2023,
    3,
-   20
+   37
   ],
   [
    2024,
    6,
-   25
+   35
   ],
   [
    2025,
    10,
-   17
+   28
   ],
   [
    2026,
-   14,
-   25
+   16,
+   39
   ]
  ],
  "profiles": [
@@ -105,7 +105,7 @@
    "c": "sis",
    "a": "Vensy Vydia, Rahmat Gernowo",
    "doi": "10.35877/454ri.jinav4955",
-   "n": 0,
+   "n": 1,
    "en": 1,
    "src": "curated"
   },
@@ -117,7 +117,7 @@
    "c": "nlp",
    "a": "Rizky Haryanto Putro",
    "doi": "10.70404/ketik.v3i03.626",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -128,7 +128,7 @@
    "c": "nlp",
    "a": "Maulifa Sekar Arum",
    "doi": "10.70404/ketik.v3i03.627",
-   "n": 0,
+   "n": 1,
    "src": "curated"
   },
   {
@@ -165,6 +165,18 @@
    "doi": "10.33633/joins.v11i1.16125",
    "n": 0,
    "src": "curated"
+  },
+  {
+   "y": 2026,
+   "t": "Hybrid MCDM and Explainable Clustering for Sustainability Performance Segmentation of MSMEs",
+   "v": "Computational Economics",
+   "k": "jurnal",
+   "c": "cv",
+   "a": "Saifur Rohman Cholil, Sekar Cinta Amaria",
+   "n": 0,
+   "src": "auto",
+   "doi": "10.1007/s10614-026-11487-5",
+   "en": 1
   },
   {
    "y": 2026,
@@ -235,6 +247,18 @@
    "en": 1
   },
   {
+   "y": 2026,
+   "t": "Smartwatch-Based Human Activity Recognition Using Random Forest, Kernel Support Vector Machine, and K-Nearest Neighbors: A Comparative Study of Sensor Data Classification Accuracy",
+   "v": "Jurnal Informatika dan Rekayasa Perangkat Lunak",
+   "k": "jurnal",
+   "c": "iot",
+   "a": "Jihan Kusumawardhani",
+   "n": 0,
+   "src": "auto",
+   "url": "https://publikasiilmiah.unwahas.ac.id/JINRPL/article/view/15035",
+   "en": 1
+  },
+  {
    "y": 2025,
    "t": "A Hybrid Image Processing Approach for Real-Time Face Recognition in Attendance Monitoring",
    "v": "International Journal of Artificial Intelligence and Science 2(1)",
@@ -277,7 +301,7 @@
    "c": "nlp",
    "a": "Rafika Farkhul Awaliyah",
    "doi": "10.30871/jaic.v9i6.10520",
-   "n": 0,
+   "n": 2,
    "en": 1,
    "src": "curated"
   },
@@ -301,7 +325,7 @@
    "c": "its",
    "a": "",
    "doi": "10.18517/ijods.6.2.103-112.2025",
-   "n": 2,
+   "n": 3,
    "en": 1,
    "src": "curated"
   },
@@ -324,7 +348,7 @@
    "c": "its",
    "a": "Hasna Rizqia Khairunnisa",
    "doi": "10.51519/journalisi.v7i3.1159",
-   "n": 1,
+   "n": 4,
    "en": 1,
    "src": "curated"
   },
@@ -336,7 +360,7 @@
    "c": "pkm",
    "a": "Lenny Margaretta Huizen, Vensy Vydia",
    "doi": "10.26623/dimastik.v3i1.11370",
-   "n": 4,
+   "n": 7,
    "src": "curated"
   },
   {
@@ -420,7 +444,7 @@
    "c": "pkm",
    "a": "Vensy Vydia, Lenny Margaretta Huizen",
    "doi": "10.26623/dimastik.v2i2.9603",
-   "n": 0,
+   "n": 1,
    "src": "curated"
   },
   {
@@ -431,7 +455,7 @@
    "c": "dss",
    "a": "Agusta Praba Ristadi Pinem, Nur Wakhidah",
    "doi": "10.20895/infotel.v16i4.1099",
-   "n": 4,
+   "n": 6,
    "en": 1,
    "src": "curated"
   },
@@ -443,7 +467,7 @@
    "c": "cv",
    "a": "Luqman Hakim, Rofiatul Khoiriyah",
    "doi": "10.63158/ijais.v1.i1.5",
-   "n": 3,
+   "n": 5,
    "en": 1,
    "src": "curated"
   },
@@ -506,7 +530,7 @@
    "c": "dss",
    "a": "Lenny Margaretta Huizen, Agusta Praba Ristadi Pinem",
    "doi": "10.24246/aiti.v19i2.213-227",
-   "n": 0,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -517,7 +541,7 @@
    "c": "sis",
    "a": "Muhammad Surya Jati Pradana, B. Very Christioko, Agusta Praba Ristadi Pinem",
    "doi": "10.25126/jtiik.2021864089",
-   "n": 5,
+   "n": 7,
    "src": "curated"
   },
   {
@@ -529,7 +553,7 @@
    "a": "",
    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85146702217",
    "sc": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85146702217",
-   "n": 17,
+   "n": 18,
    "en": 1,
    "scopus": 1,
    "src": "sinta"
@@ -542,7 +566,7 @@
    "c": "pkm",
    "a": "Agusta Praba Ristadi Pinem, Lenny Margaretta Huizen",
    "doi": "10.26623/tmt.v2i2.4679",
-   "n": 7,
+   "n": 14,
    "src": "curated"
   },
   {
@@ -564,7 +588,7 @@
    "c": "pkm",
    "a": "Saifur Rohman Cholil, Vensy Vydia",
    "doi": "10.26623/tmt.v2i2.5129",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -575,7 +599,7 @@
    "c": "dss",
    "a": "Agusta Praba Ristadi Pinem, Mega Sekar Sari",
    "doi": "10.30656/jsii.v9i1.3955",
-   "n": 1,
+   "n": 4,
    "src": "curated"
   },
   {
@@ -586,7 +610,7 @@
    "c": "ml",
    "a": "Lenny Margaretta Huizen, Agusta Praba Ristadi Pinem, Dinar Anggit Wicaksana",
    "url": "https://garuda.kemdiktisaintek.go.id/author/view/491641?page=2",
-   "n": 0,
+   "n": 5,
    "src": "curated"
   },
   {
@@ -596,7 +620,7 @@
    "k": "jurnal",
    "c": "iot",
    "a": "April Firman Daru, Alauddin Maulana Hirzan",
-   "n": 0,
+   "n": 4,
    "src": "auto",
    "doi": "10.54554/jtec.2021.13.02.007",
    "en": 1
@@ -620,7 +644,7 @@
    "c": "ml",
    "a": "Vensy Vydia, Saifur Rohman Cholil",
    "doi": "10.35475/riptek.v15i1.113",
-   "n": 2,
+   "n": 4,
    "src": "curated"
   },
   {
@@ -631,7 +655,7 @@
    "c": "cv",
    "a": "Susanto, Dimas Dwi Budiarjo, Prind Triajeng Pungkasanti",
    "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2157996",
-   "n": 5,
+   "n": 6,
    "en": 1,
    "src": "curated",
    "scopus": 1,
@@ -658,7 +682,7 @@
    "c": "dss",
    "a": "",
    "doi": "10.1201/9780429322235-12",
-   "n": 2,
+   "n": 3,
    "en": 1,
    "src": "curated"
   },
@@ -705,7 +729,7 @@
    "k": "pkm",
    "c": "pkm",
    "a": "Titis Handayani, Nurtriana Hidayati",
-   "n": 0,
+   "n": 4,
    "src": "auto",
    "url": "https://jurnal.umj.ac.id/index.php/semnaskat/article/download/5460/3667"
   },
@@ -717,7 +741,7 @@
    "c": "dss",
    "a": "Charis Maulana, Agusta Praba Ristadi Pinem",
    "doi": "10.26623/jprt.v15i1.1483",
-   "n": 22,
+   "n": 29,
    "src": "curated"
   },
   {
@@ -728,7 +752,7 @@
    "c": "cv",
    "a": "Basworo Ardi Pramono, Whisnumurti Adhiwibowo",
    "doi": "10.22487/j26204118.2019.v2.i1.12173",
-   "n": 2,
+   "n": 3,
    "src": "curated"
   },
   {
@@ -739,7 +763,7 @@
    "c": "pkm",
    "a": "Febrian Wahyu Christanto, Agusta Praba Ristadi Pinem",
    "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2080240",
-   "n": 2,
+   "n": 3,
    "src": "curated"
   },
   {
@@ -765,7 +789,7 @@
    "c": "iot",
    "a": "Basworo Ardi Pramono, April Firman Daru",
    "doi": "10.26623/jprt.v14i1.1213",
-   "n": 7,
+   "n": 16,
    "src": "curated"
   },
   {
@@ -776,7 +800,7 @@
    "c": "cv",
    "a": "Pulung Nurtantio Andono, Susanto",
    "doi": "10.26623/transformatika.v14i1.384",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -787,7 +811,7 @@
    "c": "ml",
    "a": "Siti Asmiatun",
    "doi": "10.26623/transformatika.v13i2.139",
-   "n": 3,
+   "n": 6,
    "src": "curated"
   },
   {
@@ -798,7 +822,7 @@
    "c": "cv",
    "a": "",
    "doi": "10.26623/transformatika.v12i1.89",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   }
  ],
