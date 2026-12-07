@@ -1,6 +1,6 @@
 {
  "sources": {
-  "OpenAlex works": 66,
+  "OpenAlex works": 67,
   "Crossref": 12,
   "sinta": {
    "profile_fields": [],
@@ -19,11 +19,9 @@
    ]
   }
  },
- "run": "2026-11-30T10:21+07:00",
+ "run": "2026-12-07T10:23+07:00",
  "changes": [
-  "Metrik: {'works': 64, 'citations': 178, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 66, 'citations': 194, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'}",
-  "+ [2020] Engineering, Information and Agricultural Technology in the Global Digital Revolution (buku/ml)",
-  "+ [2026] Klasifikasi Tingkat Roasting Biji Kopi Menggunakan Metode Vision Transformer Berbasis Image Processing: Classification of Coffee Bean Roasting Levels Using the Vision Transformer Method Based on Image Processing (jurnal/cv)"
+  "Metrik: {'works': 66, 'citations': 194, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 67, 'citations': 197, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'}"
  ],
  "warnings": [
   "SINTA profil: HTTP Error 403: Forbidden",

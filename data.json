@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "metrics": {
-  "works": 66,
-  "citations": 194,
+  "works": 67,
+  "citations": 197,
   "h_index": 6,
   "i10_index": 4,
   "source": "OpenAlex"
@@ -56,7 +56,7 @@
   [
    2024,
    6,
-   36
+   35
   ],
   [
    2025,
@@ -65,8 +65,8 @@
   ],
   [
    2026,
-   17,
-   45
+   18,
+   49
   ]
  ],
  "profiles": [
@@ -128,7 +128,7 @@
    "c": "nlp",
    "a": "Maulifa Sekar Arum",
    "doi": "10.70404/ketik.v3i03.627",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -336,7 +336,7 @@
    "c": "its",
    "a": "",
    "doi": "10.18517/ijods.6.2.103-112.2025",
-   "n": 3,
+   "n": 4,
    "en": 1,
    "src": "curated"
   },
@@ -394,7 +394,7 @@
    "c": "pkm",
    "a": "Vensy Vydia, Lenny Margaretta Huizen, Saifur Rohman Cholil",
    "doi": "10.26623/dimastik.v3i2.12640",
-   "n": 1,
+   "n": 2,
    "src": "curated"
   },
   {
@@ -478,7 +478,7 @@
    "c": "cv",
    "a": "Luqman Hakim, Rofiatul Khoiriyah",
    "doi": "10.63158/ijais.v1.i1.5",
-   "n": 5,
+   "n": 6,
    "en": 1,
    "src": "curated"
   },
