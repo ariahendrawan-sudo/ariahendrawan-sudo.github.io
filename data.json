@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "metrics": {
-  "works": 67,
-  "citations": 197,
-  "h_index": 6,
+  "works": 68,
+  "citations": 200,
+  "h_index": 7,
   "i10_index": 4,
   "source": "OpenAlex"
  },
@@ -16,7 +16,7 @@
   [
    2016,
    2,
-   1
+   2
   ],
   [
    2017,
@@ -65,8 +65,8 @@
   ],
   [
    2026,
-   18,
-   49
+   19,
+   51
   ]
  ],
  "profiles": [
@@ -259,6 +259,18 @@
   },
   {
    "y": 2026,
+   "t": "Smart Urban Traffic Flow Classification using Deep Recurrent Neural Network on Metr-La Dataset",
+   "v": "Jurnal Informatika dan Rekayasa Perangkat Lunak 8(2)",
+   "k": "jurnal",
+   "c": "its",
+   "a": "Devi Kartika",
+   "n": 0,
+   "src": "auto",
+   "url": "https://publikasiilmiah.unwahas.ac.id/JINRPL/article/view/15059",
+   "en": 1
+  },
+  {
+   "y": 2026,
    "t": "Smartwatch-Based Human Activity Recognition Using Random Forest, Kernel Support Vector Machine, and K-Nearest Neighbors: A Comparative Study of Sensor Data Classification Accuracy",
    "v": "Jurnal Informatika dan Rekayasa Perangkat Lunak",
    "k": "jurnal",
@@ -336,7 +348,7 @@
    "c": "its",
    "a": "",
    "doi": "10.18517/ijods.6.2.103-112.2025",
-   "n": 4,
+   "n": 5,
    "en": 1,
    "src": "curated"
   },
@@ -478,7 +490,7 @@
    "c": "cv",
    "a": "Luqman Hakim, Rofiatul Khoiriyah",
    "doi": "10.63158/ijais.v1.i1.5",
-   "n": 6,
+   "n": 7,
    "en": 1,
    "src": "curated"
   },
@@ -845,7 +857,7 @@
    "c": "cv",
    "a": "",
    "doi": "10.26623/transformatika.v12i1.89",
-   "n": 2,
+   "n": 3,
    "src": "curated"
   }
  ],

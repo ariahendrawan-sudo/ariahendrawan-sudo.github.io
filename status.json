@@ -1,6 +1,6 @@
 {
  "sources": {
-  "OpenAlex works": 67,
+  "OpenAlex works": 68,
   "Crossref": 12,
   "sinta": {
    "profile_fields": [],
@@ -19,9 +19,10 @@
    ]
   }
  },
- "run": "2026-12-07T10:23+07:00",
+ "run": "2026-12-14T16:57+07:00",
  "changes": [
-  "Metrik: {'works': 66, 'citations': 194, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 67, 'citations': 197, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'}"
+  "Metrik: {'works': 67, 'citations': 197, 'h_index': 6, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 68, 'citations': 200, 'h_index': 7, 'i10_index': 4, 'source': 'OpenAlex'}",
+  "+ [2026] Smart Urban Traffic Flow Classification using Deep Recurrent Neural Network on Metr-La Dataset (jurnal/its)"
  ],
  "warnings": [
   "SINTA profil: HTTP Error 403: Forbidden",
