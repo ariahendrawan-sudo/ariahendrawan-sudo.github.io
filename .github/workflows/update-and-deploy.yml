@@ -36,11 +36,13 @@ jobs:
 
       - name: Siapkan Chromium untuk pre-render
         run: |
-          pip install --quiet playwright
+          pip install --quiet playwright markdown
           python -m playwright install --with-deps chromium
 
       - name: Pre-render HTML statis (SEO) dan sitemap
-        run: python scripts/prerender.py
+        run: |
+          python scripts/prerender.py
+          python scripts/build_gagasan.py
 
       - name: Simpan perubahan
         run: |

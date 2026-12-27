@@ -39,6 +39,24 @@ GitHub Actions.
 - **Entri baru otomatis** ditandai `"src":"auto"`. Periksa klaster/jenisnya sesekali.
 - **Pembaruan seketika:** tab Actions → Run workflow.
 
+## Menambah tulisan di halaman Gagasan
+
+Buat berkas baru `tulisan/judul-singkat.md` (huruf kecil, tanda hubung) di GitHub, lalu *Commit*:
+
+```
+---
+judul: Judul tulisan
+tanggal: 2026-12-27
+topik: AI dan Pendidikan
+ringkasan: Satu atau dua kalimat inti.
+---
+Isi tulisan. Gunakan ## untuk subjudul.
+```
+
+Halaman `gagasan/` dibuat otomatis oleh `scripts/build_gagasan.py` saat deploy.
+Tambahkan baris `draf: ya` agar tulisan tidak tampil di situs. Berkasnya tetap
+terbaca publik di repositori ini.
+
 ## Catatan data
 
 - Metrik (karya, sitasi, h-index, i10) bersumber dari OpenAlex dan dapat berbeda dari Scopus.
