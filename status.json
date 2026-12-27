@@ -19,10 +19,8 @@
    ]
   }
  },
- "run": "2026-12-27T17:47+07:00",
- "changes": [
-  "Metrik: {'works': 69, 'citations': 205, 'h_index': 7, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 70, 'citations': 218, 'h_index': 7, 'i10_index': 5, 'source': 'OpenAlex'}"
- ],
+ "run": "2026-12-27T17:49+07:00",
+ "changes": [],
  "warnings": [
   "SINTA profil: HTTP Error 403: Forbidden",
   "SINTA researches: HTTP Error 403: Forbidden",
