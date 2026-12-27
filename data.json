@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-27",
  "metrics": {
-  "works": 69,
-  "citations": 205,
+  "works": 70,
+  "citations": 218,
   "h_index": 7,
-  "i10_index": 4,
+  "i10_index": 5,
   "source": "OpenAlex"
  },
  "counts_by_year": [
@@ -55,18 +55,18 @@
   ],
   [
    2024,
-   6,
-   35
+   7,
+   37
   ],
   [
    2025,
    10,
-   35
+   40
   ],
   [
    2026,
    20,
-   55
+   61
   ]
  ],
  "profiles": [
@@ -230,7 +230,7 @@
    "c": "pkm",
    "a": "Atmoko Nugroho, Astrid Novita Putri, Saifur Rohman Cholil",
    "doi": "10.26623/dimastik.v4i2.15794",
-   "n": 0,
+   "n": 1,
    "src": "curated"
   },
   {
@@ -417,7 +417,7 @@
    "c": "pkm",
    "a": "Vensy Vydia, Lenny Margaretta Huizen, Saifur Rohman Cholil",
    "doi": "10.26623/dimastik.v3i2.12640",
-   "n": 2,
+   "n": 3,
    "src": "curated"
   },
   {
@@ -441,7 +441,7 @@
    "a": "",
    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85184244970",
    "sc": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85184244970",
-   "n": 9,
+   "n": 11,
    "en": 1,
    "scopus": 1,
    "q": "Q2",

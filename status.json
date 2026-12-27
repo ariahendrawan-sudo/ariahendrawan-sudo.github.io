@@ -1,6 +1,6 @@
 {
  "sources": {
-  "OpenAlex works": 69,
+  "OpenAlex works": 70,
   "Crossref": 12,
   "sinta": {
    "profile_fields": [],
@@ -19,10 +19,9 @@
    ]
   }
  },
- "run": "2026-12-21T08:12+07:00",
+ "run": "2026-12-27T17:47+07:00",
  "changes": [
-  "Metrik: {'works': 68, 'citations': 200, 'h_index': 7, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 69, 'citations': 205, 'h_index': 7, 'i10_index': 4, 'source': 'OpenAlex'}",
-  "+ [2026] TREN PENGEMBANGAN SISTEM PENDUKUNG KEPUTUSAN MENGGUNAKAN METODE WASPAS: SYSTEMATIC LITERATURE REVIEW (jurnal/dss)"
+  "Metrik: {'works': 69, 'citations': 205, 'h_index': 7, 'i10_index': 4, 'source': 'OpenAlex'} -> {'works': 70, 'citations': 218, 'h_index': 7, 'i10_index': 5, 'source': 'OpenAlex'}"
  ],
  "warnings": [
   "SINTA profil: HTTP Error 403: Forbidden",
